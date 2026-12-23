@@ -1,0 +1,16 @@
+/.quarto/
+/_book/
+/book/
+/docs/
+/prompts/
+/superpowers/
+/.superpowers/
+*-prompt.md
+*-prompts.md
+__pycache__/
+.DS_Store
+
+**/*.quarto_ipynb
+
+/tarkasamgraha-*.zip
+/tarkasamgraha-*.bundle

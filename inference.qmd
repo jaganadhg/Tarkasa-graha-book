@@ -1,0 +1,69 @@
+# How inference works
+
+You can see smoke rising from a hill, but the trees hide its source. How do you get from what you see to a claim about what you cannot see?
+
+## From smoke to fire {#s44}
+
+[अनुमितिकरणमनुमानम् । परामर्शजन्यं ज्ञानमनुमितिः । व्याप्तिविशिष्टपक्षधर्मताज्ञानं परामर्शः । यथा वह्निव्याप्यधूमवानयं पर्वत इति ज्ञानं परामर्शः । तज्जन्यं पर्वतो वह्निमानिति ज्ञानमनुमितिः । यत्र यत्र धूमस्तत्राग्निरिति साहचर्यनियमो व्याप्तिः । व्याप्यस्य पर्वतादिवृत्तित्वं पक्षधर्मता ॥]{.sa lang=sa-Deva}
+
+Inference (*anumāna*) is the means by which inferential cognition (*anumiti*) arises. What produces this cognition is **reflection on the sign** (*parāmarśa*). In a single judgement we recognise the sign in the subject and its invariable connection with the property to be proved.
+
+For example, we judge “This hill has smoke, which is invariably accompanied by fire.” That is reflection on the sign. The resulting judgement, “The hill has fire,” is inferential cognition.
+
+**Invariable concomitance** (*vyāpti*) means that wherever the sign occurs, the property to be proved also occurs. Here the rule is that wherever there is smoke, there is fire. **Presence of the sign in the subject** (*pakṣadharmatā*) is the fact that this hill has smoke.
+
+## Inference for oneself and for another {#s45}
+
+[अनुमानं द्विविधं स्वार्थं परार्थं च । तत्र स्वार्थं स्वानुमितिहेतुः । तथा हि स्वयमेव भूयो दर्शनेन यत्र धूमस्तत्राग्निरिति महानसादौ व्याप्तिं गृहीत्वा पर्वतसमीपं गतस्तद्गते चाग्नौ संदिहानः पर्वते धूमं पश्यन्व्याप्तिं स्मरति यत्र धूमस्तत्राग्निरिति । तदनन्तरं वह्निव्याप्यधूमवानयं पर्वत इति ज्ञानमुत्पद्यते । अयमेव लिङ्गपरामर्श इत्युच्यते । तस्मात्पर्वतो वह्निमानिति ज्ञानमनुमितिरुत्पद्यते । तदेतत्स्वार्थानुमानम् । यत्तु स्वयं धूमादग्निमनुमाय परप्रतिपत्त्यर्थं पञ्चावयववाक्यं प्रयुङ्क्ते तत्परार्थानुमानम् । यथा पर्वतो वह्निमान्धूमवत्त्वात् । यो यो धूमवान्स वह्निमान् यथा महानसः । तथा चायम् । तस्मात्तथेति । अनेन प्रतिपादिताल्लिङ्गात्परोऽप्यग्निं प्रतिपद्यते ॥]{.sa lang=sa-Deva}
+
+Inference is of two kinds. **Inference for oneself** produces one’s own inferential cognition. Repeated observations in kitchens and elsewhere have taught you that wherever there is smoke, there is fire. Approaching a hill, you wonder whether there is fire on it. You see smoke on the hill and recall the rule. You then judge “This hill has smoke, which is invariably accompanied by fire.” This is reflection on the sign. From it you infer that the hill has fire.
+
+In **inference for another**, you have already inferred fire from smoke. You present a five-part argument to help someone else reach the same judgement. The hill has fire because it has smoke. Whatever has smoke has fire, as a kitchen does. This hill is such a case. Therefore the hill has fire. From the sign presented in this way, the listener too can infer fire.
+
+## The five parts of an argument {#s46}
+
+[प्रतिज्ञाहेतूदाहरणोपनयनिगमनानि पञ्चावयवाः । पर्वतो वह्निमानिति प्रतिज्ञा । धूमवत्त्वादिति हेतुः । यो यो धूमवान्सोऽग्निमान्यथा महानस इत्युदाहरणम् । तथा चायमित्युपनयः । तस्मात्तथेति निगमनम् ॥]{.sa lang=sa-Deva}
+
+An argument has five parts.
+
+1. **Thesis.** The hill has fire.
+2. **Reason.** Because it has smoke.
+3. **Example.** Whatever has smoke has fire, as a kitchen does.
+4. **Application.** This hill is such a case.
+5. **Conclusion.** Therefore the hill has fire.
+
+<!-- example -->
+
+## Reflection on the sign {#s47}
+
+[स्वार्थानुमितिपरार्थानुमित्योर्लिङ्गपरामर्श एव करणम् । तस्माल्लिङ्गपरामर्शोऽनुमानम् ॥]{.sa lang=sa-Deva}
+
+Whether one reasons for oneself or for another, reflection on the sign is the instrument that produces inferential cognition. That reflection is therefore what we call inference.
+
+## Three kinds of inferential sign {#s48}
+
+[लिङ्गं त्रिविधम् । अन्वयव्यतिरेकि केवलान्वयि केवलव्यतिरेकि चेति । अन्वयेन व्यतिरेकेण च व्याप्तिमदन्वयव्यतिरेकि । यथा वह्नौ साध्ये धूमवत्त्वम् । यत्र धूमस्तत्राग्निर्यथा महानस इत्यन्वयव्याप्तिः । यत्र वह्निर्नास्ति तत्र धूमोऽपि नास्ति यथा महाह्रद इति व्यतिरेकव्याप्तिः । अन्वयमात्रव्याप्तिकं केवलान्वयि यथा घटोऽभिधेयः प्रमेयत्वात्पटवत् । अत्र प्रमेयत्वाभिधेयत्वयोर्व्यतिरेकव्याप्तिर्नास्ति सर्वस्यापि प्रमेयत्वादभिधेयत्वाच्च । व्यतिरेकमात्रव्याप्तिकं केवलव्यतिरेकि यथा पृथिवीतरेभ्यो भिद्यते गन्धवत्त्वात् । यदितरेभ्यो न भिद्यते न तद्गन्धवत् । यथा जलम् । न चेयं तथा । तस्माच्च तथेति । यद्गन्धवत्तदितरभिन्नमित्यन्वयदृष्टान्तो नास्ति पृथिवीमात्रस्य पक्षत्वात् ॥]{.sa lang=sa-Deva}
+
+An inferential sign (*liṅga*) is of three kinds, according to how its invariable connection with the property to be proved is established.
+
+- **By agreement and difference.** Wherever there is smoke there is fire, as in a kitchen. Wherever fire is absent, smoke is absent too, as in a deep lake.
+- **By agreement alone.** A pot is nameable because it is knowable, just like a cloth. Here everything is knowable and nameable, so no negative instance is available.
+- **By difference alone.** Earth differs from the other substances because it possesses smell. A substance that belongs among those others, such as water, lacks smell. Earth possesses smell and therefore stands apart. There is no independent positive instance, since the subject already includes all earth.
+
+## The subject of inference {#s49}
+
+[संदिग्धसाध्यवान्पक्षः । यथा धूमवत्त्वे हेतौ पर्वतः ॥]{.sa lang=sa-Deva}
+
+The subject (*pakṣa*) is the case in which the presence of the property to be proved (*sādhya*) is in doubt. When we reason from smoke to fire, the subject is the hill.
+
+## A similar instance {#s50}
+
+[निश्चितसाध्यवान्सपक्षः । यथा तत्रैव महानसः ॥]{.sa lang=sa-Deva}
+
+A similar instance (*sapakṣa*) is a case in which the property to be proved is known to be present. In the same argument, the kitchen is a similar instance.
+
+## A dissimilar instance {#s51}
+
+[निश्चितसाध्याभाववान्विपक्षः । यथा तत्रैव महाह्रदः ॥]{.sa lang=sa-Deva}
+
+A dissimilar instance (*vipakṣa*) is a case in which the property to be proved is known to be absent. Here the deep lake is a dissimilar instance.

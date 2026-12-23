@@ -1,0 +1,49 @@
+# Faulty reasoning
+
+Try reversing the rule about smoke. Does every fire give off smoke? A single piece of glowing iron will matter when we test the argument.
+
+## Five kinds of fallacious reason {#s52}
+
+[सव्यभिचारविरुद्धसत्प्रतिपक्षासिद्धबाधिताः पञ्च हेत्वाभासाः ॥]{.sa lang=sa-Deva}
+
+There are five kinds of fallacious reason (*hetvābhāsa*). A reason may be inconclusive, contradictory, counterbalanced, unestablished or defeated by another means of knowledge.
+
+## An inconclusive reason {#s53}
+
+[सव्यभिचारोऽनैकान्तिकः । स त्रिविधः । साधारणासाधारणानुपसंहारिभेदात् । तत्र साध्याभाववद्वृत्तिः साधारणोऽनैकान्तिकः । यथा पर्वतो वह्निमान्प्रमेयत्वादिति प्रमेयत्वस्य वह्न्यभाववति ह्रदे विद्यमानत्वात् । सर्वसपक्षविपक्षव्यावृत्तोऽसाधारणः । यथा शब्दो नित्यः शब्दत्वादिति । शब्दत्वं सर्वेभ्यो नित्येभ्योऽनित्येभ्यश्च व्यावृत्तं शब्दमात्रवृत्ति । अन्वयव्यतिरेकदृष्टान्तरहितोऽनुपसंहारी । यथा सर्वमनित्यं प्रमेयत्वादिति । अत्र सर्वस्यापि पक्षत्वाद्दृष्टान्तो नास्ति ॥]{.sa lang=sa-Deva}
+
+An inconclusive reason fails to settle the question. This can happen in three ways.
+
+- **Too widely shared.** “The hill has fire because it is knowable.” The reason occurs even where the property to be proved is absent. A lake without fire is also knowable.
+- **Too narrowly shared.** “Sound is eternal because it has the property of being sound.” That property belongs to sound alone. It is absent from every independent instance, whether eternal or non-eternal.
+- **No independent instance.** “Everything is non-eternal because it is knowable.” The subject includes everything, leaving no example to establish either agreement or difference.
+
+## A contradictory reason {#s54}
+
+[साध्याभावव्याप्तो हेतुर्विरुद्धः । यथा शब्दो नित्यः कृतकत्वादिति । कृतकत्वं हि नित्यत्वाभावेनानित्यत्वेन व्याप्तम् ॥]{.sa lang=sa-Deva}
+
+A contradictory reason invariably accompanies the absence of the property to be proved. Consider “Sound is eternal because it is produced.” Whatever is produced is non-eternal, so the reason establishes the opposite of the thesis.
+
+## A counterbalanced reason {#s55}
+
+[यस्य साध्याभावसाधकं हेत्वन्तरं विद्यते स सत्प्रतिपक्षः । यथा शब्दो नित्यः श्रावणत्वाच्छब्दत्ववदिति । शब्दोऽनित्यः कार्यत्वाद्घटवदिति ॥]{.sa lang=sa-Deva}
+
+A reason is counterbalanced when a second reason supports the opposite thesis. One person argues, “Sound is eternal because it is audible, like the universal ‘being a sound’.” Another replies, “Sound is non-eternal because it is an effect, like a pot.”
+
+## An unestablished reason {#s56}
+
+[असिद्धस्त्रिविधः । आश्रयासिद्धः स्वरूपासिद्धो व्याप्यत्वासिद्धश्चेति । आश्रयासिद्धो यथा गगनारविन्दं सुरभ्यरविन्दत्वात्सरोजारविन्दवत् । अत्र गगनारविन्दमाश्रयः । स च नास्त्येव । स्वरूपासिद्धो यथा शब्दो गुणश्चाक्षुषत्वात् । अत्र चाक्षुषत्वं शब्दे नास्ति शब्दस्य श्रावणत्वात् । सोपाधिको व्याप्यत्वासिद्धः । साध्यव्यापकत्वे सति साधनाव्यापक उपाधिः । साध्यसमानाधिकरणात्यन्ताभावाप्रतियोगित्वं साध्यव्यापकत्वम् । साधनवन्निष्ठात्यन्ताभावप्रतियोगित्वं साधनाव्यापकत्वम् । पर्वतो धूमवान्वह्निमत्त्वादित्यत्रार्द्रेन्धनसंयोग उपाधिः । तथा हि । यत्र धूमस्तत्रार्द्रेन्धनसंयोग इति साध्यव्यापकता । यत्र वह्निस्तत्रार्द्रेन्धनसंयोगो नास्त्ययोगोलक आर्द्रेन्धनसंयोगाभावादिति साधनाव्यापकता । एवं साध्यव्यापकत्वे सति साधनाव्यापकत्वादार्द्रेन्धनसंयोग उपाधिः । सोपाधिकत्वाद्वह्निमत्त्वं व्याप्यत्वासिद्धम् ॥]{.sa lang=sa-Deva}
+
+A reason can be unestablished in three ways.
+
+1. **The subject is unestablished.** “A sky lotus is fragrant because it is a lotus, like a lotus growing in a lake.” The subject, a sky lotus, does not exist.
+2. **The sign is unestablished in the subject.** “Sound is a quality because it is visible.” Sound is audible. The proposed reason, visibility, is absent from sound.
+3. **The invariable connection is unestablished.** “The hill has smoke because it has fire.” A limiting condition (*upādhi*) applies wherever the property to be proved occurs, yet fails to apply in at least one instance of the reason. In this example, smoke requires contact with damp fuel. A glowing iron ball has fire without contact with damp fuel. Fire alone therefore fails to establish smoke.
+
+<!-- example -->
+
+## A reason defeated by another means of knowledge {#s57}
+
+[यस्य साध्याभावः प्रमाणान्तरेण निश्चितः स बाधितः । यथा वह्निरनुष्णो द्रव्यत्वादिति । अत्रानुष्णत्वं साध्यं तदभाव उष्णत्वं स्पार्शनप्रत्यक्षेण गृह्यत इति बाधितत्वम् ॥]{.sa lang=sa-Deva}
+
+A reason is defeated when another means of knowledge establishes the absence of the property to be proved. Consider “Fire lacks heat because it is a substance.” Perception through touch establishes that fire is hot and so rules out the thesis.

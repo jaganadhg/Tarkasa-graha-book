@@ -1,0 +1,115 @@
+# From pleasure to absence
+
+The closing passages finish the list of qualities and return to the seven categories. Keep a clay pot in mind. What holds it together? What was absent before it was made?
+
+## Pleasure {#s66}
+
+[सर्वेषामनुकूलतया वेदनीयं सुखम् ॥]{.sa lang=sa-Deva}
+
+Pleasure is what everyone experiences as welcome.
+
+## Pain {#s67}
+
+[सर्वेषां प्रतिकूलतया वेदनीयं दुःखम् ॥]{.sa lang=sa-Deva}
+
+Pain is what everyone experiences as unwelcome.
+
+## Desire {#s68}
+
+[इच्छा कामः ॥]{.sa lang=sa-Deva}
+
+Desire is longing.
+
+## Aversion {#s69}
+
+[क्रोधो द्वेषः ॥]{.sa lang=sa-Deva}
+
+Aversion is anger.
+
+## Effort {#s70}
+
+[कृतिः प्रयत्नः ॥]{.sa lang=sa-Deva}
+
+Effort is the exertion of the will.
+
+## Merit {#s71}
+
+[विहितकर्मजन्यो धर्मः ॥]{.sa lang=sa-Deva}
+
+Merit arises from performing a prescribed action.
+
+## Demerit {#s72}
+
+[निषिद्धकर्मजन्यस्त्वधर्मः ॥]{.sa lang=sa-Deva}
+
+Demerit arises from performing a forbidden action.
+
+## Eight qualities of the self {#s73}
+
+[बुद्ध्यादयोऽष्टावात्ममात्रविशेषगुणाः ॥]{.sa lang=sa-Deva}
+
+The eight qualities beginning with cognition are distinctive qualities of the self alone. They are cognition, pleasure, pain, desire, aversion, effort, merit and demerit.
+
+## Eternal and non-eternal qualities {#s74}
+
+[बुद्धीच्छाप्रयत्ना द्विविधाः । नित्या अनित्याश्च । नित्या ईश्वरस्य । अनित्या जीवस्य ॥]{.sa lang=sa-Deva}
+
+Cognition, desire and effort are of two kinds. They are eternal in God and non-eternal in the individual self.
+
+## Three kinds of disposition {#s75}
+
+[संस्कारस्त्रिविधः । वेगो भावना स्थितिस्थापकश्चेति । वेगः पृथिव्यादिचतुष्टयमनोवृत्तिः । अनुभवजन्या स्मृतिहेतुर्भावनात्ममात्रवृत्तिः । अन्यथा कृतस्य पुनस्तदवस्थापकः स्थितिस्थापकः कटादिपृथिवीवृत्तिः ॥]{.sa lang=sa-Deva}
+
+Disposition (*saṃskāra*) takes three forms.
+
+- **Impetus** belongs to earth, water, fire, air and mind.
+- **A mental impression** arises from apprehension and gives rise to memory. It belongs to the self alone.
+- **Elasticity** restores an object to its earlier shape after deformation. It belongs to objects made of earth, such as a woven mat.
+
+## Action as motion {#s76}
+
+[चलनात्मकं कर्म । ऊर्ध्वदेशसंयोगहेतुरुत्क्षेपणम् । अधोदेशसंयोगहेतुरवक्षेपणम् । शरीरसंनिकृष्टसंयोगहेतुराकुञ्चनम् । विप्रकृष्टसंयोगहेतुः प्रसारणम् । अन्यत्सर्वं गमनम् । पृथिव्यादिचतुष्टयमनोमात्रवृत्ति ॥]{.sa lang=sa-Deva}
+
+Action (*karma*) consists in motion. Upward motion brings a body into contact with a higher place, downward motion with a lower one. Contraction brings a part nearer the body. Extension takes it farther away. Locomotion covers all other motion.
+
+Action occurs only in earth, water, fire, air and mind.
+
+## Universals {#s77}
+
+[नित्यमेकमनेकानुगतं सामान्यम् । द्रव्यगुणकर्मवृत्ति । तद्द्विविधं परापरभेदात् । परं सत्ता । अपरं द्रव्यत्वादिः ॥]{.sa lang=sa-Deva}
+
+A universal is one, eternal and present in many individuals. Universals inhere in substances, qualities and actions. They are of two kinds, higher and lower. Existence (*sattā*) is the highest universal. Being a substance (*dravyatva*) is an example of a lower universal.
+
+## Particularities {#s78}
+
+[नित्यद्रव्यवृत्तयो व्यावर्तका विशेषाः ॥]{.sa lang=sa-Deva}
+
+Particularities inhere in eternal substances and distinguish each one from all the others.
+
+## Inherence {#s79}
+
+[नित्यसंबन्धः समवायः । अयुतसिद्धवृत्तिः । ययोर्द्वयोर्मध्य एकमविनश्यदपराश्रितमेवावतिष्ठते तावयुतसिद्धौ । यथावयवावयविनौ गुणगुणिनौ क्रियाक्रियावन्तौ जातिव्यक्ती विशेषनित्यद्रव्ये चेति ॥]{.sa lang=sa-Deva}
+
+Inherence is an eternal relation between an inseparable pair. A pair is inseparable in this sense when one member, for as long as it exists, depends on the other for its existence.
+
+Examples are the parts and their whole, a quality and its bearer, an action and the substance that moves, a universal and an individual, and a particularity and its eternal substance.
+
+## Four kinds of absence {#s80}
+
+[अनादिः सान्तः प्रागभावः । उत्पत्तेः पूर्वं कार्यस्य । सादिरनन्तः प्रध्वंसः । उत्पत्त्यनन्तरं कार्यस्य । त्रैकालिकसंसर्गावच्छिन्नप्रतियोगिताकोऽत्यन्ताभावः । यथा भूतले घटो नास्तीति । तादात्म्यसंबन्धावच्छिन्नप्रतियोगिताकोऽन्योन्याभावः यथा घटः पटो न भवतीति ॥]{.sa lang=sa-Deva}
+
+**Prior absence** has no beginning but has an end. It is the absence of an effect before its production.
+
+**Absence after destruction** has a beginning but no end. It begins when a previously produced effect is destroyed.
+
+**Absolute absence** rules out a particular relation in the past, present and future. The example is “There is no pot on the ground.”
+
+**Mutual absence** rules out identity. For example, “A pot is not a cloth.”
+
+<!-- example -->
+
+## Back to the seven {#s81}
+
+[सर्वेषां पदार्थानां यथायथमुक्तेष्वन्तर्भावात्सप्तैव पदार्था इति सिद्धम् ॥]{.sa lang=sa-Deva}
+
+Since every object of knowledge falls under one of the categories already described, it follows that there are exactly seven categories.

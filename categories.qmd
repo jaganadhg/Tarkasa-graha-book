@@ -1,0 +1,60 @@
+# The seven categories
+
+A red pot rolls across the floor. We can name the pot, its colour and its motion. Do all three belong to the same category?
+
+## An opening dedication {#s1}
+
+[निधाय हृदि विश्वेशं विधाय गुरुवन्दनम् ।\
+बालानां सुखबोधाय क्रियते तर्कसंग्रहः ॥]{.sa lang=sa-Deva}
+
+With the Lord of the universe in my heart and a bow to my teachers, I compose this *Compendium of Reasoning* so that beginners may understand with ease.
+
+## What are the seven categories? {#s2}
+
+[द्रव्यगुणकर्मसामान्यविशेषसमवायाभावाः सप्त पदार्थाः ॥]{.sa lang=sa-Deva}
+
+The seven categories are substance, quality, action, universal, particularity, inherence and absence.
+
+<!-- example -->
+
+## Nine substances {#s3}
+
+[तत्र द्रव्याणि पृथिव्यप्तेजोवाय्वाकाशकालदिगात्ममनांसि नवैव ॥]{.sa lang=sa-Deva}
+
+There are exactly nine substances. They are earth, water, fire, air, ether, time, space, self and mind.
+
+## Twenty-four qualities {#s4}
+
+[रूपरसगन्धस्पर्शसंख्यापरिमाणपृथक्त्वसंयोगविभागपरत्वापरत्वगुरुत्वद्रवत्वस्नेहशब्दबुद्धिसुखदुःखेच्छाद्वेषप्रयत्नधर्माधर्मसंस्काराश्चतुर्विंशतिर्गुणाः ॥]{.sa lang=sa-Deva}
+
+The twenty-four qualities are colour, taste, smell, touch, number, magnitude, distinctness, conjunction, disjunction, remoteness, nearness, heaviness, fluidity, cohesion, sound, cognition, pleasure, pain, desire, aversion, effort, merit, demerit and disposition.
+
+## Five kinds of action {#s5}
+
+[उत्क्षेपणावक्षेपणाकुञ्चनप्रसारणगमनानि पञ्च कर्माणि ॥]{.sa lang=sa-Deva}
+
+The five kinds of action are upward motion, downward motion, contraction, extension and locomotion.
+
+## Two kinds of universal {#s6}
+
+[परमपरं चेति द्विविधं सामान्यम् ॥]{.sa lang=sa-Deva}
+
+Universals are of two kinds. A higher universal has a wider scope and a lower universal a narrower one.
+
+## Particularity {#s7}
+
+[नित्यद्रव्यवृत्तयो विशेषास्त्वनन्ता एव ॥]{.sa lang=sa-Deva}
+
+Particularities inhere in eternal substances and are infinite in number.
+
+## Inherence {#s8}
+
+[समवायस्त्वेक एव ॥]{.sa lang=sa-Deva}
+
+There is only one relation of inherence.
+
+## Four kinds of absence {#s9}
+
+[अभावश्चतुर्विधः । प्रागभावः प्रध्वंसाभावोऽत्यन्ताभावोऽन्योन्याभावश्चेति ॥]{.sa lang=sa-Deva}
+
+Absence is of four kinds. These are prior absence, absence after destruction, absolute absence and mutual absence.

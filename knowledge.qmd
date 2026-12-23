@@ -1,0 +1,89 @@
+# Knowledge and perception
+
+A glint catches your eye. Is it silver or the inside of a shell? Both judgements are cognitions. What makes one of them knowledge?
+
+## Cognition, memory and apprehension {#s34}
+
+[सर्वव्यवहारहेतुर्बुद्धिर्ज्ञानम् । सा द्विविधा स्मृतिरनुभवश्च । संस्कारमात्रजन्यं ज्ञानं स्मृतिः । तद्भिन्नं ज्ञानमनुभवः ॥]{.sa lang=sa-Deva}
+
+Cognition (*buddhi*, also called *jñāna*) underlies our everyday dealings. It has two forms. **Memory** (*smṛti*) is cognition produced by a mental impression alone. **Apprehension** (*anubhava*) is any cognition other than memory.
+
+## When is a cognition valid? {#s35}
+
+[स द्विविधो यथार्थोऽयथार्थश्च । तद्वति तत्प्रकारकोऽनुभवो यथार्थः । यथा रजत इदं रजतमिति ज्ञानम् । स एव प्रमेत्युच्यते । तदभाववति तत्प्रकारकोऽनुभवोऽयथार्थः । यथा शुक्ताविदं रजतमिति ज्ञानम् ॥]{.sa lang=sa-Deva}
+
+An apprehension can be true or false. It is true when it attributes to an object a property the object possesses. For example, on seeing silver we judge “This is silver.” Such an apprehension is called **valid cognition** (*pramā*).
+
+An apprehension is false when it attributes to an object a property it lacks. We see mother-of-pearl and judge “This is silver.”
+
+## Four means of knowledge and their results {#s36}
+
+[यथार्थानुभवश्चतुर्विधः प्रत्यक्षानुमित्युपमितिशाब्दभेदात् । तत्करणमपि चतुर्विधं प्रत्यक्षानुमानोपमानशब्दभेदात् ॥]{.sa lang=sa-Deva}
+
+There are four kinds of valid cognition (*pramā*), each with its own means of knowledge (*pramāṇa*).
+
+- **Perception** yields perceptual cognition.
+- **Inference** yields inferential cognition.
+- **Comparison** yields knowledge of what a name denotes.
+- **Verbal testimony** yields verbal cognition, the understanding of a sentence’s meaning.
+
+## Instrument {#s37}
+
+[असाधारणं कारणं करणम् ।]{.sa lang=sa-Deva}
+
+An instrument (*karaṇa*) is the distinctive cause of an effect.
+
+## Cause {#s38}
+
+[कार्यनियतपूर्ववृत्ति कारणम् ।]{.sa lang=sa-Deva}
+
+A cause (*kāraṇa*) invariably precedes its effect.
+
+## Effect {#s39}
+
+[कार्यं प्रागभावप्रतियोगि ॥]{.sa lang=sa-Deva}
+
+An effect (*kārya*) is the counterpart of its own prior absence. When the effect arises, that absence ends.
+
+## Three kinds of cause {#s40}
+
+[कारणं त्रिविधं समवाय्यसमवायिनिमित्तभेदात् । यत्समवेतं कार्यमुत्पद्यते तत्समवायिकारणम् । यथा तन्तवः पटस्य पटश्च स्वगतरूपादेः । कार्येण कारणेन वा सहैकस्मिन्नर्थे समवेतत्वे सति यत्कारणं तदसमवायिकारणम् । यथा तन्तुसंयोगः पटस्य तन्तुरूपं पटरूपस्य । तदुभयभिन्नं कारणं निमित्तकारणम् । यथा तुरीवेमादिकं पटस्य ।]{.sa lang=sa-Deva}
+
+Causes are of three kinds.
+
+An **inherent cause** is that in which the effect inheres when it arises. The threads are the inherent cause of the cloth. The cloth in turn is the inherent cause of its colour.
+
+A **non-inherent cause** inheres in the same substance as the effect or its inherent cause. The conjunction of the threads is a non-inherent cause of the cloth. The colour of the threads is a non-inherent cause of the cloth’s colour.
+
+An **efficient cause** is any cause outside these two classes. The shuttle and the loom are efficient causes of the cloth.
+
+<!-- example -->
+
+## Which cause is the instrument? {#s41}
+
+[तदेतत्त्रिविधकारणमध्ये यदसाधारणं कारणं तदेव करणम् ॥]{.sa lang=sa-Deva}
+
+Among these three kinds of cause, the one that plays the distinctive role in producing the effect is the instrument.
+
+## Two forms of perception {#s42}
+
+[तत्र प्रत्यक्षज्ञानकरणं प्रत्यक्षम् । इन्द्रियार्थसन्निकर्षजन्यं ज्ञानं प्रत्यक्षम् । तद्द्विविधं निर्विकल्पकं सविकल्पकं चेति । तत्र निष्प्रकारकं ज्ञानं निर्विकल्पकं यथेदं किञ्चित् । सप्रकारकं ज्ञानं सविकल्पकं यथा डित्थोऽयं ब्राह्मणोऽयं श्यामोऽयमिति ॥]{.sa lang=sa-Deva}
+
+The term *pratyakṣa* names both the means of perceptual cognition and the cognition that arises from a connection between a sense faculty and its object.
+
+**Indeterminate perception** apprehends an object without attributing a feature to it, as in “something here.” **Determinate perception** apprehends an object as having a particular feature, as in “This is Ḍittha,” “He is a Brahmin” or “He is dark.”
+
+## Six kinds of sense–object connection {#s43}
+
+[प्रत्यक्षज्ञानहेतुरिन्द्रियार्थसन्निकर्षः षड्विधः । संयोगः संयुक्तसमवायः संयुक्तसमवेतसमवायः समवायः समवेतसमवायो विशेषणविशेष्यभावश्चेति । चक्षुषा घटप्रत्यक्षजनने संयोगः सन्निकर्षः । घटरूपप्रत्यक्षजनने संयुक्तसमवायः सन्निकर्षः चक्षुःसंयुक्ते घटे रूपस्य समवायात् । रूपत्वसामान्यप्रत्यक्षे संयुक्तसमवेतसमवायः सन्निकर्षः चक्षुःसंयुक्ते घटे रूपं समवेतं तत्र रूपत्वस्य समवायात् । श्रोत्रेण शब्दसाक्षात्कारे समवायः सन्निकर्षः कर्णविवरवृत्त्याकाशस्य श्रोत्रत्वात् शब्दस्याकाशगुणत्वात् गुणगुणिनोश्च समवायात् । शब्दत्वसाक्षात्कारे समवेतसमवायः सन्निकर्षः श्रोत्रसमवेते शब्दे शब्दत्वस्य समवायात् । अभावप्रत्यक्षे विशेषणविशेष्यभावः सन्निकर्षः घटाभाववद्भूतलमित्यत्र चक्षुःसंयुक्ते भूतले घटाभावस्य विशेषणत्वात् । एवं सन्निकर्षषट्कजन्यं ज्ञानं प्रत्यक्षम् । तत्करणमिन्द्रियम् । तस्मादिन्द्रियं प्रत्यक्षप्रमाणमिति सिद्धम् ॥]{.sa lang=sa-Deva}
+
+A sense faculty can be connected with its object in six ways.
+
+1. **Conjunction.** The eye perceives a pot through contact with it.
+2. **Inherence in what is conjoined.** The eye perceives the pot’s colour because the colour inheres in the pot in contact with the eye.
+3. **Double inherence in what is conjoined.** The eye perceives the universal “being a colour.” This universal inheres in the colour, which in turn inheres in the pot in contact with the eye.
+4. **Inherence.** The faculty of hearing is the ether in the ear cavity. Sound inheres in that ether as a quality inheres in its bearer.
+5. **Inherence in what inheres.** We perceive the universal “being a sound” because it inheres in a sound that itself inheres in the faculty of hearing.
+6. **Relation of qualifier to qualified.** We see that there is no pot on the ground. The absence of a pot qualifies the ground in contact with the eye.
+
+Cognition produced through any of these six connections is perceptual cognition. The sense faculty is its instrument and thus a means of perceptual knowledge.

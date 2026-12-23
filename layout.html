@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Read all 81 passages of Annaṃbhaṭṭa’s Tarkasaṃgraha in Sanskrit and plain English, with Indian scripts, illustrated examples and practice questions.">
+<title>$pagetitle$</title>
+<link rel="icon" href="assets/lotus.svg" type="image/svg+xml">
+<link rel="stylesheet" href="assets/book.css">
+<script defer src="assets/scripts.js"></script>
+<script defer src="assets/passages.js"></script>
+<script defer src="assets/book.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<svg xmlns="http://www.w3.org/2000/svg" width="0" height="0" style="position:absolute" aria-hidden="true">
+<symbol id="arrow" viewBox="0 0 24 24"><path d="M3 12h18m-7-7 7 7-7 7"/></symbol>
+<symbol id="bookmark" viewBox="0 0 24 24"><path d="M6 21V5q0-2 2-2h8q2 0 2 2v16l-6-4Z"/></symbol>
+<symbol id="glass" viewBox="0 0 24 24"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6"/></symbol>
+<symbol id="list" viewBox="0 0 24 24"><path d="M8 5h13M8 12h13M8 19h13M3 5h.7M3 12h.7M3 19h.7"/></symbol>
+<symbol id="grid" viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/></symbol>
+<symbol id="down" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></symbol>
+<symbol id="close" viewBox="0 0 24 24"><path d="M5 5l14 14M19 5 5 19"/></symbol>
+</svg>
+<header class="top">
+<div class="wrap bar">
+<a class="brand" href="index.html"><img src="assets/lotus.svg" width="43" height="40" alt="">Tarkasaṃgraha</a>
+<nav class="navlinks" aria-label="Book">
+<a href="index.html#contents">Chapters</a>
+<a href="glossary.html">Glossary</a>
+<a href="about.html">About</a>
+</nav>
+<div class="tools js">
+<button type="button" class="plain" id="search" aria-label="Search book" title="Search book (/)"><svg><use href="#glass"/></svg></button>
+<button type="button" class="plain" id="saved" aria-label="Bookmarks" title="Bookmarks"><svg><use href="#bookmark"/></svg></button>
+<span class="rule"></span>
+<label class="script-select" title="Choose a script for Sanskrit">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 5h12M9 2v3M5 9q3 6 7 7M13 5Q11 14 3 18M13 21l4.5-12L22 21M15 17h5"/></svg>
+<span id="script-label">Devanagari</span><svg class="down"><use href="#down"/></svg>
+<select id="script" aria-label="Sanskrit script">
+<option value="Deva">Devanagari · देवनागरी</option>
+<option value="Beng">Bengali · বাংলা</option>
+<option value="Assam">Assamese · অসমীয়া</option>
+<option value="Gujr">Gujarati · ગુજરાતી</option>
+<option value="Guru">Gurmukhi · ਗੁਰਮੁਖੀ</option>
+<option value="Knda">Kannada · ಕನ್ನಡ</option>
+<option value="Mlym">Malayalam · മലയാളം</option>
+<option value="Orya">Odia · ଓଡ଼ିଆ</option>
+<option value="Taml">Tamil · தமிழ்</option>
+<option value="Telu">Telugu · తెలుగు</option>
+<option value="Latn">IAST · Roman</option>
+</select>
+</label>
+</div>
+</div>
+</header>
+<main id="main" class="wrap">
+$body$
+</main>
+<footer class="wrap foot">
+<a href="index.html"><img src="assets/lotus.svg" width="32" height="28" alt="">Tarkasaṃgraha</a>
+<p>This reading edition was created with OpenAI models using the <a href="about.html#edition">1930 source edition</a>.<br>
+<a href="about.html#corrections">Please report errors or suggest corrections.</a></p>
+<a href="#main">Back to top ↑</a>
+</footer>
+<dialog id="finder" aria-labelledby="dialog-title">
+<div class="dialog-head"><h2 id="dialog-title">Search book</h2><button id="close-dialog" class="plain" aria-label="Close"><svg><use href="#close"/></svg></button></div>
+<input id="query" type="search" autofocus placeholder="Search a word, a phrase or a passage number" aria-label="Search all passages">
+<div id="results"></div>
+</dialog>
+</body>
+</html>

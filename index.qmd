@@ -1,0 +1,32 @@
+# Tarkasaṃgraha {.unnumbered}
+
+```{=html}
+<div class="hero">
+  <div class="cover-text">
+    <div class="book-name"><span class="sa" lang="sa-Deva">तर्कसंग्रहः</span><i></i></div>
+    <h1>Tarkasaṃgraha</h1>
+    <p class="byline">by Annaṃbhaṭṭa</p>
+    <p class="synopsis">A guide to Indian logic and the nature of reality. <br>Read the original Sanskrit alongside a plain English translation.</p>
+    <div class="actions">
+      <a class="primary" href="categories.html" id="begin">
+        <svg viewBox="0 0 24 24"><path d="M12 6Q8 3 2 4v15q6-1 10 2 4-3 10-2V4q-6-1-10 2v15"/></svg>
+        <span>Start reading</span>
+      </a>
+      <a class="random js" href="inference.html#s44" id="random">
+        <svg viewBox="0 0 24 24"><path d="M3 6h2c6 0 7 12 13 12h3m-3-3 3 3-3 3M3 18h2q2.6 0 5-3.5M14 9q2-3 4-3h3m-3-3 3 3-3 3"/></svg>
+        Random passage
+      </a>
+    </div>
+  </div>
+  <img class="landscape" src="assets/hill.webp" width="1536" height="1024" alt="At an ancient Indian university inspired by Nalanda, a teacher and students sit in a riverside courtyard. Smoke rises beside a brick hall on the hill, illustrating the inference from smoke to fire in passage 44." fetchpriority="high">
+</div>
+<div class="divider"><span>◆</span></div>
+<div class="toc-head" id="contents">
+  <h2>Table of contents</h2>
+  <div class="switch js" role="group" aria-label="Contents view">
+    <button aria-pressed="true" data-show="chapters"><svg><use href="#grid"/></svg>Chapters</button>
+    <button aria-pressed="false" data-show="passages"><svg><use href="#list"/></svg>All passages</button>
+  </div>
+</div>
+<!-- contents -->
+```

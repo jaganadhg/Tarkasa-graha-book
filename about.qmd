@@ -1,0 +1,47 @@
+# About this book
+
+Annaṃbhaṭṭa begins with a promise to make a difficult subject easy for beginners. His *Tarkasaṃgraha*, or *Compendium of Reasoning*, brings together the study of knowledge in Nyāya and the analysis of what exists in Vaiśeṣika.
+
+Start with [the seven categories](categories.qmd), or go straight to [the smoky hill](inference.qmd#s44) to see an argument at work. The accounts of matter, perception and the divine express the author’s philosophical system. Read the examples in that historical setting.
+
+## Reading in another script
+
+Use the script menu in the header to change how the Sanskrit is written. The language stays Sanskrit and the translation stays English. IAST uses Roman letters with diacritics. Automatic transliteration is a reading aid. Bengali uses ব for both *ba* and *va*. In Tamil, raised numbers distinguish stops that share a letter. Tamil and Gurmukhi use approximations for some Sanskrit sounds. Check the Devanagari when a spelling matters.
+
+The Malayalam view uses anusvara ([ം]{lang=ml}) for a final *m*, as in [ഗുരുവന്ദനം]{lang=ml}. It uses chillu letters in words such as [കർമ]{lang=ml} and [വഹ്നിമാൻ]{lang=ml} and keeps the joined consonants in [കാര്യം]{lang=ml} and [ഇന്ദ്രിയം]{lang=ml}.
+
+Search with the magnifying glass or press **/**. Enter a passage number, English words, Devanagari, the selected script or Roman Sanskrit. The bookmark icon saves a passage on this device. Bookmarks, script choice and reading position use this browser’s local storage when available. Nothing is sent to a reading service.
+
+## Translation choices
+
+In [§2](categories.qmd#s2) this edition translates *padārtha* as **category**. The *Dīpikā* on printed page 2 explains a *padārtha* as anything that can be named. The English notes on page 73 call “category” a useful approximation. A pot, its colour and even its absence can all be named. Each belongs to a different category.
+
+Some everyday words have a narrower sense here. **Action** (*karma*) means motion when it names a category, as [§76](relations.qmd#s76) explains. In [§§71–72](relations.qmd#s71), the word refers to a prescribed or forbidden act.
+
+[§36](knowledge.qmd#s36) distinguishes a **means of knowledge** (*pramāṇa*) from the **valid cognition** (*pramā*) it produces. In [§44](inference.qmd#s44), for instance, we use inference (*anumāna*) to arrive at the judgement that the hill has fire. That judgement is the resulting inferential cognition (*anumiti*). See the printed discussion on pages 180, 183 and 233.
+
+## The source edition {#edition}
+
+This reading edition is based on [*Tarka-Saṃgraha of Annambhaṭṭa* (1930), scanned book at Sanskrit Documents](https://sanskritdocuments.org/scannedbooks/ebooks/Tarka-SangrahaReprint.pdf). The Digital Library of India identifier is **4990010249886**. The PDF is about 36 MB.
+
+Yashwant Vasudev Athalye edited the volume. Mahadev Rajaram Bodas contributed the introduction and English translation. The Bhandarkar Oriental Research Institute published this re-impression of the revised and enlarged second edition in Poona as volume LV of the Bombay Sanskrit Series.
+
+The 81 numbered passages follow the Sanskrit root text on printed pages 1–64. Select the page number beside any passage to open the scan. If your PDF viewer opens at the beginning, add 77 to the printed page number. For instance, [§2](categories.qmd#s2) starts on printed page 2, PDF page 79. The scan also includes Annaṃbhaṭṭa’s *Dīpikā*, Govardhana’s *Nyāya-bodhinī*, and the edition’s notes.
+
+## How this reading edition was created
+
+OpenAI models helped transcribe the Sanskrit from the scan, prepare the new plain English translation, and create the glossary, illustrations, examples and exercises. The translation draws on the Sanskrit text and the explanations in the printed volume. You can consult Bodas’s original English translation in the scan.
+
+Line breaks, spacing, punctuation and some Sanskrit spellings have been regularised. Footnote markers and variant readings are omitted. The translation sometimes makes a referent explicit or separates a list into steps.
+
+For comparison, consult the [University of Delhi Sanskrit text](https://cl.sanskrit.du.ac.in/etexts/etext.php?text=Tark) and the [GRETIL Roman transcription](https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_annaMbhatta-tarkasaMgraha.htm). Wording and numbering can differ between editions.
+
+## Report an error or suggest a correction {#corrections}
+
+This reading edition may contain mistakes. Please report any errors you find in the Sanskrit, translation, script rendering or study materials. Include the passage number or page, the wording you saw and your suggested correction. For a script issue, tell us which script you selected. A reference to the printed edition is helpful.
+
+<!-- report -->
+
+## Credits
+
+The bundled Noto fonts are distributed under the [SIL Open Font License](assets/fonts/LICENSE.txt). The print title page carries an “All rights reserved” notice. No licence for redistribution of the original scan is asserted here.

@@ -1,0 +1,95 @@
+# Qualities of substances
+
+Imagine two cups touching on a table. You can count them, compare their sizes and move one away. Which qualities change, and which stay the same?
+
+## Colour {#s19}
+
+[चक्षुर्मात्रग्राह्यो गुणो रूपम् । तच्च शुक्लनीलपीतरक्तहरितकपिशचित्रभेदात्सप्तविधं पृथिवीजलतेजोवृत्ति । तत्र पृथिव्यां सप्तविधम् । अभास्वरशुक्लं जले । भास्वरशुक्लं तेजसि ॥]{.sa lang=sa-Deva}
+
+Colour is the quality grasped by sight alone. It has seven varieties, white, blue, yellow, red, green, brown and variegated. Earth can have all seven. Water has a white that does not shine, and fire has a shining white.
+
+## Taste {#s20}
+
+[रसनग्राह्यो गुणो रसः । स च मधुराम्ललवणकटुकषायतिक्तभेदात्षड्विधः पृथिवीजलवृत्तिः । पृथिव्यां षड्विधः । जले मधुर एव ॥]{.sa lang=sa-Deva}
+
+Taste is the quality grasped by the tongue. It has six varieties, sweet, sour, salty, pungent, astringent and bitter. Earth can have all six. Water has sweetness alone.
+
+## Smell {#s21}
+
+[घ्राणग्राह्यो गुणो गन्धः । स च द्विविधः सुरभिरसुरभिश्च । पृथिवीमात्रवृत्तिः ॥]{.sa lang=sa-Deva}
+
+Smell is the quality grasped by the nose. It is either pleasant or unpleasant, and belongs to earth alone.
+
+## Touch {#s22}
+
+[त्वगिन्द्रियमात्रग्राह्यो गुणः स्पर्शः । स च त्रिविधः । शीतोष्णानुष्णाशीतभेदात् पृथिव्यप्तेजोवायुवृत्तिः । तत्र शीतो जले । उष्णस्तेजसि । अनुष्णाशीतः पृथिवीवाय्वोः ॥]{.sa lang=sa-Deva}
+
+Touch is the quality perceived by the skin alone. It takes three forms. Water is cool, fire is hot, and earth and air are neither hot nor cool.
+
+## What heating changes {#s23}
+
+[रूपादिचतुष्टयं पृथिव्यां पाकजमनित्यं च । अन्यत्रापाकजं नित्यमनित्यं च । नित्यगतं नित्यम् । अनित्यगतमनित्यम् ॥]{.sa lang=sa-Deva}
+
+In earth, colour, taste, smell and touch arise through heating and are non-eternal. In other substances these qualities arise without heating. There they are eternal in an eternal substance and non-eternal in a non-eternal substance.
+
+## Number {#s24}
+
+[एकत्वादिव्यवहारहेतुः संख्या । नवद्रव्यवृत्तिरेकत्वादिपरार्धपर्यन्ता । एकत्वं नित्यमनित्यं च । नित्यगतं नित्यमनित्यगतमनित्यम् । द्वित्वादिकं तु सर्वत्रानित्यमेव ॥]{.sa lang=sa-Deva}
+
+Number lets us speak of one, two and so on. It belongs to all nine kinds of substance and ranges from one to the vast number called *parārdha*. Oneness is eternal in an eternal substance and non-eternal in a non-eternal one. Twoness and all higher numbers are always non-eternal.
+
+## Magnitude {#s25}
+
+[मानव्यवहारकारणं परिमाणं नवद्रव्यवृत्ति । तच्चतुर्विधम् अणु महद्दीर्घं ह्रस्वं चेति ॥]{.sa lang=sa-Deva}
+
+Magnitude makes measurement possible. It belongs to all nine kinds of substance. Its four forms are small, large, long and short.
+
+## Distinctness {#s26}
+
+[पृथग्व्यवहारकारणं पृथक्त्वं सर्वद्रव्यवृत्ति ॥]{.sa lang=sa-Deva}
+
+Distinctness is the basis for speaking of one substance as distinct from another. It belongs to all substances.
+
+## Conjunction {#s27}
+
+[संयुक्तव्यवहारहेतुः संयोगः । सर्वद्रव्यवृत्तिः ॥]{.sa lang=sa-Deva}
+
+Conjunction is the basis for saying that two substances are in contact. It occurs in all nine kinds of substance.
+
+## Disjunction {#s28}
+
+[संयोगनाशको गुणो विभागः । सर्वद्रव्यवृत्तिः ॥]{.sa lang=sa-Deva}
+
+Disjunction is the quality that ends a conjunction. It too occurs in all nine kinds of substance.
+
+<!-- example -->
+
+## Remoteness and nearness {#s29}
+
+[परापरव्यवहारासाधारणकारणे परत्वापरत्वे । पृथिव्यादिचतुष्टयमनोवृत्तिनी । ते द्विविधे दिक्कृते कालकृते च । दूरस्थे दिक्कृतं परत्वम् । समीपस्थे दिक्कृतमपरत्वम् । ज्येष्ठे कालकृतं परत्वम् । कनिष्ठे कालकृतमपरत्वम् ॥]{.sa lang=sa-Deva}
+
+Remoteness and nearness are the distinctive grounds for comparing distance and age. They occur in earth, water, fire, air and mind. In space, the more distant object is remote and the closer one near. In time, the elder is more remote and the younger nearer.
+
+## Heaviness {#s30}
+
+[आद्यपतनासमवायिकारणं गुरुत्वं पृथिवीजलवृत्ति ॥]{.sa lang=sa-Deva}
+
+Heaviness is the non-inherent cause of the first downward motion in a fall. It belongs to earth and water.
+
+## Fluidity {#s31}
+
+[आद्यस्यन्दनासमवायिकारणं द्रवत्वं पृथिव्यप्तेजोवृत्ति । तद्द्विविधं सांसिद्धिकं नैमित्तिकं च । सांसिद्धिकं जले नैमित्तिकं पृथिवीतेजसोः । पृथिव्यां घृतादावग्निसंयोगजन्यं द्रवत्वम् । तेजसि सुवर्णादौ ॥]{.sa lang=sa-Deva}
+
+Fluidity is the non-inherent cause of the first motion in a flow. It belongs to earth, water and fire. In water it is natural. In earth and fire it is induced. Contact with fire makes ghee flow, an example from earth, and melts gold, an example from fire.
+
+## Cohesion {#s32}
+
+[चूर्णादिपिण्डीभावहेतुर्गुणः स्नेहः । जलमात्रवृत्तिः ॥]{.sa lang=sa-Deva}
+
+Cohesion is the quality that makes loose particles, such as grains of flour, clump together. It belongs to water alone.
+
+## Sound {#s33}
+
+[श्रोत्रग्राह्यो गुणः शब्दः । आकाशमात्रवृत्तिः । स द्विविधो ध्वन्यात्मको वर्णात्मकश्चेति । ध्वन्यात्मको भेर्यादौ । वर्णात्मकः संस्कृतभाषादिरूपः ॥]{.sa lang=sa-Deva}
+
+Sound (*śabda*) is the quality perceived by hearing. It belongs to ether alone. Sound is of two kinds. A drumbeat illustrates unarticulated sound. Speech in Sanskrit or another language illustrates articulated sound.

@@ -1,0 +1,32 @@
+project:
+  type: book
+  output-dir: _book
+  resources:
+    - assets/
+  post-render: python3 scripts/publish.py
+
+book:
+  title: "Tarkasaṃgraha"
+  author: "Annaṃbhaṭṭa"
+  search: false
+  chapters:
+    - index.qmd
+    - categories.qmd
+    - substances.qmd
+    - qualities.qmd
+    - knowledge.qmd
+    - inference.qmd
+    - fallacies.qmd
+    - words.qmd
+    - relations.qmd
+    - glossary.qmd
+    - about.qmd
+
+format:
+  html:
+    minimal: true
+    theme: none
+    template: layout.html
+    number-sections: false
+    section-divs: true
+    toc: false

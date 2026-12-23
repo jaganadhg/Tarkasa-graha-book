@@ -1,0 +1,63 @@
+# The nine substances
+
+What makes a clay cup an instance of earth? Follow the author as he pairs each element with a sense and a quality, then asks what makes experience itself possible.
+
+## Earth and smell {#s10}
+
+[गन्धवती पृथिवी । सा द्विविधा नित्यानित्या च । नित्या परमाणुरूपा । अनित्या कार्यरूपा । पुनस्त्रिविधा शरीरेन्द्रियविषयभेदात् । शरीरमस्मदादीनाम् । इन्द्रियं गन्धग्राहकं घ्राणं नासाग्रवर्ति । विषयो मृत्पाषाणादिः ॥]{.sa lang=sa-Deva}
+
+Earth is the substance that possesses smell. It is eternal in the form of atoms and non-eternal in the form of their products. These products fall into three groups. There are bodies like ours, the faculty of smell at the tip of the nose, and objects such as clay and stone.
+
+## Water and taste {#s11}
+
+[शीतस्पर्शवत्य आपः । ता द्विविधा नित्या अनित्याश्च । नित्याः परमाणुरूपाः । अनित्याः कार्यरूपाः । पुनस्त्रिविधाः शरीरेन्द्रियविषयभेदात् । शरीरं वरुणलोके । इन्द्रियं रसग्राहकं रसनं जिह्वाग्रवर्ति । विषयः सरित्समुद्रादिः ॥]{.sa lang=sa-Deva}
+
+Water is cool to the touch. Its atoms are eternal and its products non-eternal. These products include bodies in the realm of Varuṇa, the faculty of taste at the tip of the tongue, and objects such as rivers and oceans.
+
+## Fire and sight {#s12}
+
+[उष्णस्पर्शवत्तेजः । तद्द्विविधं नित्यमनित्यं च । नित्यं परमाणुरूपम् । अनित्यं कार्यरूपम् । पुनस्त्रिविधं शरीरेन्द्रियविषयभेदात् । शरीरमादित्यलोके । इन्द्रियं रूपग्राहकं चक्षुः कृष्णताराग्रवर्ति । विषयश्चतुर्विधः । भौमदिव्यौदर्याकरजभेदात् । भौमं वह्न्यादिकम् । अबिन्धनं दिव्यं विद्युदादि । भुक्तस्य परिणामहेतुरौदर्यम् । आकरजं सुवर्णादि ॥]{.sa lang=sa-Deva}
+
+Fire (*tejas*) is hot to the touch. Its atoms are eternal and its products non-eternal. These products include bodies in the realm of the sun, the faculty of sight at the front of the pupil that perceives colour, and objects of four kinds.
+
+Flames are an example of earthly fire. Lightning is heavenly fire, fuelled by water. Digestive fire transforms the food we eat. Gold is an example of fire that originates in a mine.
+
+## Air, touch and breath {#s13}
+
+[रूपरहितस्पर्शवान्वायुः । स द्विविधो नित्योऽनित्यश्च । नित्यः परमाणुरूपः । अनित्यः कार्यरूपः । पुनस्त्रिविधः शरीरेन्द्रियविषयभेदात् । शरीरं वायुलोके । इन्द्रियं स्पर्शग्राहकं त्वक्सर्वशरीरवर्ति । विषयो वृक्षादिकम्पनहेतुः ॥ शरीरान्तःसंचारी वायुः प्राणः । स चैकोऽप्युपाधिभेदात्प्राणापानादिसंज्ञां लभते ॥]{.sa lang=sa-Deva}
+
+Air has the quality of touch and lacks colour. Its atoms are eternal and its products non-eternal. These products include bodies in the realm of wind, the faculty of touch in the skin throughout the body, and the wind that makes trees and other objects shake.
+
+Air circulating inside the body is the vital breath. Though one, it takes different names, such as *prāṇa* and *apāna*, according to the conditions under which it acts.
+
+## Ether and sound {#s14}
+
+[शब्दगुणमाकाशम् । तच्चैकं विभु नित्यं च ॥]{.sa lang=sa-Deva}
+
+Ether (*ākāśa*) is the substance whose distinctive quality is sound. It is one, all-pervading and eternal.
+
+<!-- example -->
+
+## Time {#s15}
+
+[अतीतादिव्यवहारहेतुः कालः । स चैको विभुर्नित्यश्च ॥]{.sa lang=sa-Deva}
+
+Time makes it possible to speak of the past and other times. It is one, all-pervading and eternal.
+
+## Space and direction {#s16}
+
+[प्राच्यादिव्यवहारहेतुर्दिक् । सा चैका विभ्वी नित्या च ॥]{.sa lang=sa-Deva}
+
+Space (*dik*) makes it possible to speak of east and the other directions. It is one, all-pervading and eternal.
+
+## The self {#s17}
+
+[ज्ञानाधिकरणमात्मा । स द्विविधः परमात्मा जीवात्मा च । तत्रेश्वरः सर्वज्ञः परमात्मैक एव । जीवात्मा प्रतिशरीरं भिन्नो विभुर्नित्यश्च ॥]{.sa lang=sa-Deva}
+
+The self (*ātman*) is the substance in which cognition inheres. There are two kinds of self, supreme and individual. The supreme self is the one all-knowing Lord. Each body has a distinct individual self, all-pervading and eternal.
+
+## The mind {#s18}
+
+[सुखाद्युपलब्धिसाधनमिन्द्रियं मनः । तच्च प्रत्यात्मनियतत्वादनन्तं परमाणुरूपं नित्यं च ॥]{.sa lang=sa-Deva}
+
+The mind (*manas*) is the inner sense through which we apprehend pleasure and other states of the self. Each self has its own mind, so minds are countless. Each mind is atomic in size and eternal.

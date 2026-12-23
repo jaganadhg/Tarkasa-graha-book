@@ -1,0 +1,65 @@
+# Comparison and testimony
+
+Someone describes an unfamiliar animal as looking like a cow. Later you meet one in the forest. What did the words teach you, and what did you learn by seeing the resemblance?
+
+## Learning a name by comparison {#s58}
+
+[उपमितिकरणमुपमानम् । संज्ञासंज्ञिसम्बन्धज्ञानमुपमितिः । तत्करणं सादृश्यज्ञानम् । अतिदेशवाक्यार्थस्मरणमवान्तरव्यापारः । तथा हि कश्चिद्गवयशब्दार्थमजानन्कुतश्चिदारण्यकपुरुषाद्गोसदृशो गवय इति श्रुत्वा वनं गतो वाक्यार्थं स्मरन्गोसदृशं पिण्डं पश्यति । तदनन्तरमसौ गवयशब्दवाच्य इत्युपमितिरुत्पद्यते ॥]{.sa lang=sa-Deva}
+
+Comparison (*upamāna*) is the means by which we learn the relation between a name and what it denotes. The resulting knowledge is called *upamiti*. We gain it by recognising a resemblance, with the recollection of an earlier description as the intermediate step.
+
+A traveller who does not know what *gavaya* means hears a forest dweller say “A gavaya resembles a cow.” In the forest the traveller recalls this description and sees a cow-like animal. Then comes the recognition “This is the animal the word *gavaya* denotes.”
+
+## Verbal testimony {#s59}
+
+[आप्तवाक्यं शब्दः । आप्तस्तु यथार्थवक्ता । वाक्यं पदसमूहः । यथा गामानयेति । शक्तं पदम् । अस्मात्पदादयमर्थो बोद्धव्य इतीश्वरसंकेतः शक्तिः ॥]{.sa lang=sa-Deva}
+
+Verbal testimony (*śabda*) is a statement by a trustworthy speaker, one who speaks truthfully about the subject. A sentence is a group of words, as in “Bring the cow.”
+
+A word has the power to convey a meaning. This power of denotation (*śakti*) rests on the divine convention that a particular word is to convey a particular meaning.
+
+## Three conditions for understanding a sentence {#s60}
+
+[आकाङ्क्षा योग्यता सन्निधिश्च वाक्यार्थज्ञानहेतुः । पदस्य पदान्तरव्यतिरेकप्रयुक्तान्वयाननुभावकत्वमाकाङ्क्षा । अर्थाबाधो योग्यता । पदानामविलम्बेनोच्चारणं सन्निधिः ॥]{.sa lang=sa-Deva}
+
+We grasp the meaning of a sentence when three conditions are met.
+
+- **Expectancy** arises when a word needs another word to complete the sense.
+- **Compatibility** means that the meanings of the words fit together without contradiction.
+- **Proximity** means that the words are spoken without long gaps.
+
+## When a sentence breaks down {#s61}
+
+[आकाङ्क्षादिरहितं वाक्यमप्रमाणम् । यथा गौरश्वः पुरुषो हस्तीति न प्रमाणमाकाङ्क्षाविरहात् । अग्निना सिञ्चेदिति न प्रमाणं योग्यताविरहात् । प्रहरे प्रहरेऽसहोच्चारितानि गामानयेत्यादिपदानि न प्रमाणं सान्निध्याभावात् ॥]{.sa lang=sa-Deva}
+
+A sentence lacking any of these conditions fails as a means of knowledge. “Cow, horse, man, elephant” lacks expectancy. The list gives us no indication of how its terms belong together. “Sprinkle with fire” lacks compatibility. If “the cow” and “bring” are uttered hours apart, the words lack proximity.
+
+<!-- example -->
+
+## Vedic and ordinary statements {#s62}
+
+[वाक्यं द्विविधम् । वैदिकं लौकिकं च । वैदिकमीश्वरोक्तत्वात्सर्वमेव प्रमाणम् । लौकिकं त्वाप्तोक्तं प्रमाणम् । अन्यदप्रमाणम् ॥]{.sa lang=sa-Deva}
+
+Statements are of two kinds, Vedic and ordinary. In this account, every Vedic statement is a means of knowledge because God uttered it. An ordinary statement is a means of knowledge when a trustworthy speaker utters it. Other statements lack this authority.
+
+## Verbal cognition {#s63}
+
+[वाक्यार्थज्ञानं शाब्दज्ञानम् । तत्करणं शब्दः ॥]{.sa lang=sa-Deva}
+
+Verbal cognition (*śābdajñāna*) is the understanding of a sentence’s meaning. Verbal testimony (*śabda*) is its instrument.
+
+## Doubt, error and hypothetical reasoning {#s64}
+
+[अयथार्थानुभवस्त्रिविधः संशयविपर्ययतर्कभेदात् । एकस्मिन्धर्मिणि विरुद्धनानाधर्मवैशिष्ट्यावगाहि ज्ञानं संशयः । यथा स्थाणुर्वा पुरुषो वेति । मिथ्याज्ञानं विपर्ययः । यथा शुक्ताविदं रजतमिति । व्याप्यारोपेण व्यापकारोपस्तर्कः यथा यदि वह्निर्न स्यात्तर्हि धूमोऽपि न स्यादिति ॥]{.sa lang=sa-Deva}
+
+Three forms of apprehension fall short of valid cognition.
+
+- **Doubt** entertains incompatible possibilities about a single subject. “Is that a post or a person?”
+- **Error** is a false judgement, as when we take mother-of-pearl for silver.
+- **Hypothetical reasoning** (*tarka*) assumes a condition and draws out what must follow from it. “If there were no fire, there would be no smoke either.”
+
+## Can a memory be wrong? {#s65}
+
+[स्मृतिरपि द्विविधा । यथार्थाऽयथार्था च । प्रमाजन्या यथार्था । अप्रमाजन्याऽयथार्था ॥]{.sa lang=sa-Deva}
+
+Memory too can be true or false. A true memory arises from a valid cognition, a false memory from an invalid one.

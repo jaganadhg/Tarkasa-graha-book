@@ -1,0 +1,11 @@
+# Glossary
+
+Select a term to open its passage. The Sanskrit follows your script choice. Entries are ordered by the italic Roman spelling (IAST), ignoring diacritics.
+
+The meaning depends on the passage. For example, *śabda* means **sound** in [§33](qualities.qmd#s33) and **verbal testimony** in [§59](words.qmd#s59).
+
+::: {.js}
+Search for **karana** to find both *karaṇa* (instrument) and *kāraṇa* (cause). Type the diacritics to distinguish them.
+:::
+
+<!-- terms -->
